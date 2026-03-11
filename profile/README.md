@@ -8,6 +8,8 @@
   [![Go Version](https://img.shields.io/badge/Go-1.24%2B-00ADD8?logo=go)](https://go.dev/)
 </div>
 
+<video src="https://github.com/user-attachments/assets/704a5235-4782-4d50-bdc0-8e929ba1c8c3" width="830" autoplay loop muted playsinline></video>
+
 ---
 
 Pali is a self-hosted memory Infra for LLMs. Plug it in via REST or MCP, keep full control of your data and retrieval stack.
