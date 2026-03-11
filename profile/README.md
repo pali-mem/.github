@@ -10,7 +10,7 @@
 
 ---
 
-Pali is a self-hosted memory server for LLMs. Plug it in via REST or MCP, keep full control of your data and retrieval stack.
+Pali is a self-hosted memory Infra for LLMs. Plug it in via REST or MCP, keep full control of your data and retrieval stack.
 
 - **[pali](https://github.com/pali-mem/pali)** — Core Go server. Multi-tenant APIs, hybrid retrieval, MCP tooling, operator dashboard.
 - **[pali-py](https://github.com/pali-mem/pali-py)** — Python SDK for agents and LLM pipelines.
