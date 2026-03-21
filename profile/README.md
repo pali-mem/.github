@@ -15,6 +15,7 @@
 Pali is a self-hosted memory Infra for LLMs. Plug it in via REST or MCP, keep full control of your data and retrieval stack.
 
 - **[pali](https://github.com/pali-mem/pali)** — Core Go server. Multi-tenant APIs, hybrid retrieval, MCP tooling, operator dashboard.
+- **[docs](https://pali-mem.github.io/pali/)** - Pali docs. 
 - **[pali-py](https://github.com/pali-mem/pali-py)** — Python SDK for agents and LLM pipelines.
 - **[pali-js](https://github.com/pali-mem/pali-js)** — TypeScript/JS SDK for Node and edge environments.
 
