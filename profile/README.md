@@ -23,5 +23,3 @@ Pali is a self-hosted memory Infra for LLMs. Plug it in via REST or MCP, keep fu
 git clone https://github.com/pali-mem/pali
 cd pali && make setup && make run
 ```
-
-Docs → [github.com/pali-mem/pali](https://github.com/pali-mem/pali)
